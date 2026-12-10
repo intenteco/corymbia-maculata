@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      6.836678504943848,
+      34.034908294677734,
+      7.119420051574707
+    ],
+    "bounds_min": [
+      -7.061880111694336,
+      0.0,
+      -6.590208053588867
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 55.3660774230957,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.11260080337524414,
+      17.017454147338867,
+      0.2646059989929199
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 44,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 55.3660774230957,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 126528,
+    "vertex_count": 63969,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1687616,
+    "path": "\\\\?\\C:\\github\\eco-intent\\corymbia-maculata\\dist\\corymbia-maculata.10d",
+    "sha256": "f5c1b341bf677383a709921bcae0725906216629f76474517e0587605b732083"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 220872,
+      "camera_distance_applied": 55.3660774230957,
+      "camera_distance_requested": 55.3660774230957,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.11260080337524414,
+        17.017454147338867,
+        0.2646059989929199
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "a83a82f4012b56e4fc647d4f9898dd4a5658603f6553091b3c6afbb161b53847",
+      "width": 2048
+    },
+    {
+      "bytes": 207253,
+      "camera_distance_applied": 55.3660774230957,
+      "camera_distance_requested": 55.3660774230957,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.11260080337524414,
+        17.017454147338867,
+        0.2646059989929199
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "0c0b91c49209b26b6d3ba618287e09750f6c85dd6f68aa41ab0c2f5284acffe4",
+      "width": 2048
+    },
+    {
+      "bytes": 205645,
+      "camera_distance_applied": 55.3660774230957,
+      "camera_distance_requested": 55.3660774230957,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.11260080337524414,
+        17.017454147338867,
+        0.2646059989929199
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "575e27d9af4ea0e13db63a2cf24113f4af343f05371cfa9c788c72ddb3712837",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-25",
+  "slug": "corymbia-maculata",
+  "inspected_by_generator": false
+}
